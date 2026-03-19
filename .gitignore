@@ -6,3 +6,5 @@ backend/target/
 .vscode/
 *.iml
 .DS_Store
+
+.env
